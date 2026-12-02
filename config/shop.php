@@ -59,8 +59,8 @@ return [
     // Used by Organization JSON-LD, the WhatsApp button, and the Contact page
     // / footer / policy pages (single source of truth for all four).
     'contact' => [
-        'phone'    => env('SHOP_PHONE', '+923060974495'),
-        'whatsapp' => env('SHOP_WHATSAPP', '+923060974495'),
+        'phone'    => env('SHOP_PHONE', '+923059795657'),
+        'whatsapp' => env('SHOP_WHATSAPP', '+923059795657'),
         'email'    => env('SHOP_SUPPORT_EMAIL', 'info@goodsessentialsllc.com'),
         'hours'    => env('SHOP_SUPPORT_HOURS', 'Open 24 hours'),
     ],
